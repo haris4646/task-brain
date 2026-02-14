@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Task - Math Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🧠 Brain Task</h1>
+        <p class="subtitle">Test your math skills!</p>
+        
+        <!-- Game Info Bar -->
+        <div class="info-bar">
+            <div class="info-item">
+                <span class="label">Question:</span>
+                <span id="questionNumber">1</span> / <span id="totalQuestions">10</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Score:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Time:</span>
+                <span id="timer">0</span>s
+            </div>
+        </div>
+
+        <!-- Question Display -->
+        <div id="questionContainer" class="question-container">
+            <p id="question" class="question-text">Loading...</p>
+            <input 
+                type="number" 
+                id="answerInput" 
+                class="answer-input" 
+                placeholder="Enter your answer"
+                autocomplete="off"
+            >
+            <button id="submitBtn" class="btn btn-primary">Submit Answer</button>
+        </div>
+
+        <!-- Feedback Message -->
+        <div id="feedback" class="feedback hidden"></div>
+
+        <!-- Results Screen -->
+        <div id="resultsContainer" class="results-container hidden">
+            <h2>🎉 Game Complete!</h2>
+            <p class="results-text">Your Score: <span id="finalScore">0</span> / <span id="finalTotal">10</span></p>
+            <p class="results-text">Total Time: <span id="finalTime">0</span> seconds</p>
+            <p id="performanceMessage" class="performance-message"></p>
+            <button id="restartBtn" class="btn btn-success">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
